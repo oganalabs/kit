@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "additionalDirectories": ["../moneymap/api", "../tenancy/api"],
+    "deny": [
+      "Edit(../moneymap/**)",
+      "Edit(../tenancy/**)",
+      "Write(../moneymap/**)",
+      "Write(../tenancy/**)"
+    ]
+  }
+}
