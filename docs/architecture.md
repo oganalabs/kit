@@ -193,4 +193,4 @@ Once MoneyMap's API is stable, move the project-agnostic parts into a shared Go 
 - `auth`: PASETO signing and verifying, session checker, Google OAuth.
 - A scaffolder (`kit new feature transaction`) that writes the ten files of a vertical slice.
 
-Both tenancy and MoneyMap then import the module, and `internal/` shrinks to project-specific code. This is tracked as its own ticket (#7); the plan is ADR 0003 and `docs/kit/kit-brief.md`.
+Both tenancy and MoneyMap then import the module, and `internal/` shrinks to project-specific code. This is tracked as its own ticket (MoneyMap #7); the plan is this repository's `docs/BRIEF.md`.
